@@ -1,4 +1,4 @@
-## Placeholders are run by [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI)
+Placeholders are run by [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI).
 
 | **Placeholder**                          | **Description**                                   |
 |------------------------------------------|---------------------------------------------------|
